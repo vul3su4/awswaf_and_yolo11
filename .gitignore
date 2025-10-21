@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Model files
+*.pt
+*.pth
+*.onnx
+
+# Data files
+data/images/
+data/labels/
+runs/
+weights/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Exclude USAGE_GUIDE.md
+USAGE_GUIDE.md

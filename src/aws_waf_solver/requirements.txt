@@ -1,0 +1,15 @@
+# AWS WAF 验证码自动解答器依赖包
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+numpy>=1.24.0
+requests>=2.31.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# GPU支持 (CUDA 12.1)
+# 如果使用CUDA，请运行:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121

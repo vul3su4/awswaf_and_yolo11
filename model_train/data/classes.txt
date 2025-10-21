@@ -1,0 +1,7 @@
+bag
+bed
+hat
+clock
+curtain
+bucket
+chair
